@@ -1,52 +1,4 @@
 {
-  "2026-09-01": [
-    {
-      "signal_id": "openai-2c6ee24b",
-      "primary_keyword": "openai",
-      "keywords": [
-        "openai"
-      ],
-      "platform_count": 2,
-      "grade": "B",
-      "type": "rising_tool",
-      "top_score": 214
-    }
-  ],
-  "2026-09-02": [
-    {
-      "signal_id": "qwen3-8-flash-next-9765fbb4",
-      "primary_keyword": "qwen3.8-flash-next",
-      "keywords": [
-        "qwen3.8-flash-next"
-      ],
-      "platform_count": 2,
-      "grade": "B",
-      "type": "opportunity",
-      "top_score": 4674
-    },
-    {
-      "signal_id": "claude-8bb75b30",
-      "primary_keyword": "claude",
-      "keywords": [
-        "claude"
-      ],
-      "platform_count": 2,
-      "grade": "B",
-      "type": "rising_tool",
-      "top_score": 1163
-    },
-    {
-      "signal_id": "openai-codex-788c25f0",
-      "primary_keyword": "openai codex",
-      "keywords": [
-        "openai codex"
-      ],
-      "platform_count": 2,
-      "grade": "B",
-      "type": "rising_tool",
-      "top_score": 912
-    }
-  ],
   "2026-09-03": [
     {
       "signal_id": "gemini-48bafc50",
@@ -2797,6 +2749,74 @@
       "grade": "B",
       "type": "rising_tool",
       "top_score": 223
+    }
+  ],
+  "2026-12-02": [
+    {
+      "signal_id": "gemini-48bafc50",
+      "primary_keyword": "gemini",
+      "keywords": [
+        "gemini"
+      ],
+      "platform_count": 2,
+      "grade": "B",
+      "type": "opportunity",
+      "top_score": 3346
+    },
+    {
+      "signal_id": "claude-8bb75b30",
+      "primary_keyword": "claude",
+      "keywords": [
+        "claude"
+      ],
+      "platform_count": 2,
+      "grade": "B",
+      "type": "rising_tool",
+      "top_score": 1590
+    },
+    {
+      "signal_id": "ai-agent-1d72e998",
+      "primary_keyword": "ai agent",
+      "keywords": [
+        "ai agent"
+      ],
+      "platform_count": 2,
+      "grade": "B",
+      "type": "opportunity",
+      "top_score": 814
+    },
+    {
+      "signal_id": "ergo-e7169024",
+      "primary_keyword": "ergo",
+      "keywords": [
+        "ergo"
+      ],
+      "platform_count": 2,
+      "grade": "B",
+      "type": "rising_tool",
+      "top_score": 346
+    },
+    {
+      "signal_id": "openai-2c6ee24b",
+      "primary_keyword": "openai",
+      "keywords": [
+        "openai"
+      ],
+      "platform_count": 2,
+      "grade": "B",
+      "type": "rising_tool",
+      "top_score": 238
+    },
+    {
+      "signal_id": "perspective-c77848cc",
+      "primary_keyword": "perspective",
+      "keywords": [
+        "perspective"
+      ],
+      "platform_count": 2,
+      "grade": "B",
+      "type": "rising_tool",
+      "top_score": 81
     }
   ]
 }
