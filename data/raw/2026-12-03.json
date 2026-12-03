@@ -1,0 +1,1303 @@
+{
+  "hackernews": {
+    "source": "hackernews",
+    "collected_at": "2026-12-03T09:30:25.631290+08:00",
+    "front_page": [
+      {
+        "title": "NSA advises immediate transition to post-quantum cryptography",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+        "points": 1590,
+        "num_comments": 860,
+        "author": "intunderflow",
+        "created_at": "2026-12-02T15:52:27Z",
+        "hn_url": "https://news.ycombinator.com/item?id=50730738"
+      },
+      {
+        "title": "What to Make of the NSA Advisory",
+        "url": "https://words.filippo.io/nsa-advisory/",
+        "points": 538,
+        "num_comments": 156,
+        "author": "jvdheyden",
+        "created_at": "2026-12-02T19:24:41Z",
+        "hn_url": "https://news.ycombinator.com/item?id=50734452"
+      },
+      {
+        "title": "Anthropic and OpenAI should release their secret internal models",
+        "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+        "points": 518,
+        "num_comments": 340,
+        "author": "jekude",
+        "created_at": "2026-12-02T20:28:54Z",
+        "hn_url": "https://news.ycombinator.com/item?id=50735572"
+      },
+      {
+        "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+        "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+        "points": 439,
+        "num_comments": 100,
+        "author": "cpach",
+        "created_at": "2026-12-02T21:26:00Z",
+        "hn_url": "https://news.ycombinator.com/item?id=50736464"
+      },
+      {
+        "title": "The end of freelance web development",
+        "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
+        "points": 339,
+        "num_comments": 300,
+        "author": "vishnugupta",
+        "created_at": "2026-12-02T18:00:41Z",
+        "hn_url": "https://news.ycombinator.com/item?id=50732864"
+      },
+      {
+        "title": "Nvidia partners with SpaceX to launch datacenters into space",
+        "url": "https://www.nextplatform.com/compute/2026/12/02/nvidia-partners-with-spacex-to-launch-datacenters-into-space/5313880",
+        "points": 306,
+        "num_comments": 886,
+        "author": "jonbaer",
+        "created_at": "2026-12-02T15:41:51Z",
+        "hn_url": "https://news.ycombinator.com/item?id=50730556"
+      },
+      {
+        "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+        "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+        "points": 203,
+        "num_comments": 205,
+        "author": "ivorius",
+        "created_at": "2026-12-02T14:48:05Z",
+        "hn_url": "https://news.ycombinator.com/item?id=50729675"
+      },
+      {
+        "title": "Amber Eye: a Slay the Spire engine approaching top-level play",
+        "url": "https://8e9f.github.io/amber_eye/",
+        "points": 179,
+        "num_comments": 85,
+        "author": "gcmeplz",
+        "created_at": "2026-12-02T18:38:35Z",
+        "hn_url": "https://news.ycombinator.com/item?id=50733552"
+      },
+      {
+        "title": "OpenSSH Post-Quantum Cryptography",
+        "url": "https://www.openssh.org/pq.html",
+        "points": 177,
+        "num_comments": 17,
+        "author": "pmontra",
+        "created_at": "2026-12-02T19:42:32Z",
+        "hn_url": "https://news.ycombinator.com/item?id=50734745"
+      },
+      {
+        "title": "Ask HN: Who is hiring? (December 2026)",
+        "url": "https://news.ycombinator.com/item?id=50716606",
+        "points": 168,
+        "num_comments": 204,
+        "author": "whoishiring",
+        "created_at": "2026-12-01T16:01:40Z",
+        "hn_url": "https://news.ycombinator.com/item?id=50716606"
+      },
+      {
+        "title": "Zig gets improved float parser/formatter",
+        "url": "https://codeberg.org/ziglang/zig/pulls/37793",
+        "points": 161,
+        "num_comments": 36,
+        "author": "Retro_Dev",
+        "created_at": "2026-12-02T18:42:21Z",
+        "hn_url": "https://news.ycombinator.com/item?id=50733624"
+      },
+      {
+        "title": "Laravel Go",
+        "url": "https://github.com/laravel/go",
+        "points": 145,
+        "num_comments": 122,
+        "author": "adrianthedev",
+        "created_at": "2026-12-02T18:16:11Z",
+        "hn_url": "https://news.ycombinator.com/item?id=50733083"
+      },
+      {
+        "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
+        "url": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+        "points": 137,
+        "num_comments": 149,
+        "author": "cf100clunk",
+        "created_at": "2026-12-02T16:35:22Z",
+        "hn_url": "https://news.ycombinator.com/item?id=50731512"
+      },
+      {
+        "title": "Subminute CI",
+        "url": "https://engineering.moab.com/posts/subminute-ci/",
+        "points": 131,
+        "num_comments": 49,
+        "author": "tamentis",
+        "created_at": "2026-12-02T17:54:06Z",
+        "hn_url": "https://news.ycombinator.com/item?id=50732761"
+      },
+      {
+        "title": "The Michigan Left is a clever highway fix for cutting left-turn crashes",
+        "url": "https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/",
+        "points": 121,
+        "num_comments": 165,
+        "author": "NaOH",
+        "created_at": "2026-12-01T18:52:27Z",
+        "hn_url": "https://news.ycombinator.com/item?id=50719276"
+      },
+      {
+        "title": "AI adoption is an org design problem",
+        "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+        "points": 119,
+        "num_comments": 95,
+        "author": "kevinmannix",
+        "created_at": "2026-12-02T18:22:32Z",
+        "hn_url": "https://news.ycombinator.com/item?id=50733215"
+      },
+      {
+        "title": "Show HN: Pryzmera – Fast PDF viewer, over 1200x faster rendering than Acrobat",
+        "url": "https://pryzmera.com/",
+        "points": 109,
+        "num_comments": 44,
+        "author": "RedMindZ",
+        "created_at": "2026-12-02T15:27:15Z",
+        "hn_url": "https://news.ycombinator.com/item?id=50730306"
+      },
+      {
+        "title": "Finding faster quantum algorithms with agents and formal verification",
+        "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
+        "points": 102,
+        "num_comments": 20,
+        "author": "rbanffy",
+        "created_at": "2026-12-02T16:20:23Z",
+        "hn_url": "https://news.ycombinator.com/item?id=50731215"
+      },
+      {
+        "title": "Meta Announces IRL App",
+        "url": "https://irl.meta.com/",
+        "points": 97,
+        "num_comments": 96,
+        "author": "brianhama",
+        "created_at": "2026-12-02T18:07:08Z",
+        "hn_url": "https://news.ycombinator.com/item?id=50732953"
+      },
+      {
+        "title": "Truss: A programming language optimized for agent-written software",
+        "url": "https://github.com/finiteloop/truss",
+        "points": 96,
+        "num_comments": 72,
+        "author": "sram1337",
+        "created_at": "2026-12-02T18:51:35Z",
+        "hn_url": "https://news.ycombinator.com/item?id=50733838"
+      },
+      {
+        "title": "Kagi Us-East4 Outage",
+        "url": "https://status.kagi.com/cmx6g51q90c2t1bp7gdhw9x95",
+        "points": 88,
+        "num_comments": 23,
+        "author": "natebc",
+        "created_at": "2026-12-02T18:17:12Z",
+        "hn_url": "https://news.ycombinator.com/item?id=50733106"
+      },
+      {
+        "title": "Ask HN: Who wants to be hired? (December 2026)",
+        "url": "https://news.ycombinator.com/item?id=50716605",
+        "points": 82,
+        "num_comments": 452,
+        "author": "whoishiring",
+        "created_at": "2026-12-01T16:01:40Z",
+        "hn_url": "https://news.ycombinator.com/item?id=50716605"
+      },
+      {
+        "title": "Show HN: Open-source guitar practice studio with stem extraction and NAM rigs",
+        "url": "https://guitarist.tools",
+        "points": 72,
+        "num_comments": 27,
+        "author": "mgechev",
+        "created_at": "2026-12-02T20:40:38Z",
+        "hn_url": "https://news.ycombinator.com/item?id=50735795"
+      },
+      {
+        "title": "After a year of tinkering, my factory is finally running smoothly",
+        "url": "https://twitter.com/Steve_Yegge/status/2127977854944288923",
+        "points": 68,
+        "num_comments": 104,
+        "author": "flimp",
+        "created_at": "2026-12-02T21:52:43Z",
+        "hn_url": "https://news.ycombinator.com/item?id=50736864"
+      },
+      {
+        "title": "NPM crossed 1T monthly downloads in September",
+        "url": "https://jonchurch.com/npm-global-trend/",
+        "points": 60,
+        "num_comments": 40,
+        "author": "jonchurch_",
+        "created_at": "2026-12-02T18:45:29Z",
+        "hn_url": "https://news.ycombinator.com/item?id=50733695"
+      }
+    ],
+    "show_hn": [
+      {
+        "title": "Show HN: This up votes itself",
+        "url": "http://news.ycombinator.com/vote?for=3742902&dir=up&whence=%6e%65%77%65%73%74",
+        "points": 3531,
+        "num_comments": 82,
+        "author": "olalonde",
+        "created_at": "2012-03-23T00:40:39Z",
+        "hn_url": "https://news.ycombinator.com/item?id=3742902"
+      },
+      {
+        "title": "Show HN: Gemini Pro 3 imagines the HN front page 10 years from now",
+        "url": "https://dosaygo-studio.github.io/hn-front-page-2035/news",
+        "points": 3346,
+        "num_comments": 965,
+        "author": "keepamovin",
+        "created_at": "2025-12-09T15:00:38Z",
+        "hn_url": "https://news.ycombinator.com/item?id=46205632"
+      },
+      {
+        "title": "Show HN: I made an open-source laptop from scratch",
+        "url": "https://www.byran.ee/posts/creation/",
+        "points": 3237,
+        "num_comments": 323,
+        "author": "byran",
+        "created_at": "2025-01-22T20:41:52Z",
+        "hn_url": "https://news.ycombinator.com/item?id=42797260"
+      },
+      {
+        "title": "Show HN: I replaced a $120k bowling center system with $1,600 in ESP32s",
+        "url": "https://news.ycombinator.com/item?id=48968606",
+        "points": 2935,
+        "num_comments": 359,
+        "author": "section33",
+        "created_at": "2026-07-19T14:41:16Z",
+        "hn_url": "https://news.ycombinator.com/item?id=48968606"
+      },
+      {
+        "title": "Show HN: If YouTube had actual channels",
+        "url": "https://ytch.xyz",
+        "points": 2741,
+        "num_comments": 514,
+        "author": "hadisafa",
+        "created_at": "2024-08-14T15:10:06Z",
+        "hn_url": "https://news.ycombinator.com/item?id=41247023"
+      },
+      {
+        "title": "Show HN: A retro video game console I've been working on in my free time",
+        "url": "https://internalregister.github.io/2019/03/14/Homebrew-Console.html",
+        "points": 2690,
+        "num_comments": 210,
+        "author": "pkiller",
+        "created_at": "2019-03-14T20:25:03Z",
+        "hn_url": "https://news.ycombinator.com/item?id=19393279"
+      },
+      {
+        "title": "Show HN: An e-ink frame that hears birds and draws them as 1800s illustrations",
+        "url": "https://github.com/arnegiacomo/fugleramme",
+        "points": 2391,
+        "num_comments": 267,
+        "author": "arnemunthekaas",
+        "created_at": "2026-09-15T12:31:10Z",
+        "hn_url": "https://news.ycombinator.com/item?id=49711544"
+      },
+      {
+        "title": "Show HN: Redbean – Single-file distributable web server",
+        "url": "https://justine.lol/redbean/index.html",
+        "points": 1998,
+        "num_comments": 249,
+        "author": "jart",
+        "created_at": "2021-02-26T03:33:56Z",
+        "hn_url": "https://news.ycombinator.com/item?id=26271117"
+      },
+      {
+        "title": "Show HN: Non.io, a Reddit-like platform Ive been working on for the last 4 years",
+        "url": "https://non.io",
+        "points": 1943,
+        "num_comments": 590,
+        "author": "jjcm",
+        "created_at": "2023-06-12T16:54:38Z",
+        "hn_url": "https://news.ycombinator.com/item?id=36296695"
+      },
+      {
+        "title": "Show HN: HackerBooks – HackerTube, but for books mentioned on HN",
+        "url": "https://hackerbooks.org",
+        "points": 1870,
+        "num_comments": 308,
+        "author": "roansh",
+        "created_at": "2026-11-01T15:58:28Z",
+        "hn_url": "https://news.ycombinator.com/item?id=50326821"
+      },
+      {
+        "title": "Show HN: I may have created a new type of puzzle",
+        "url": "http://www.dogbunnypuzzle.com/",
+        "points": 1859,
+        "num_comments": 464,
+        "author": "drcode",
+        "created_at": "2022-09-18T04:37:58Z",
+        "hn_url": "https://news.ycombinator.com/item?id=32884467"
+      },
+      {
+        "title": "Show HN: I 3D scanned the interior of the Great Pyramid at Giza",
+        "url": "https://giza.mused.org/en/guided/266/inside-the-great-pyramid",
+        "points": 1752,
+        "num_comments": 280,
+        "author": "lukehollis",
+        "created_at": "2022-10-27T13:31:25Z",
+        "hn_url": "https://news.ycombinator.com/item?id=33357197"
+      },
+      {
+        "title": "Show HN: Elevators",
+        "url": "https://john.fun/elevators",
+        "points": 1680,
+        "num_comments": 415,
+        "author": "Jrh0203",
+        "created_at": "2026-07-31T15:17:28Z",
+        "hn_url": "https://news.ycombinator.com/item?id=49124218"
+      },
+      {
+        "title": "Show HN: Web Design in 4 minutes",
+        "url": "http://jgthms.com/web-design-in-4-minutes/",
+        "points": 1624,
+        "num_comments": 152,
+        "author": "bbx",
+        "created_at": "2016-07-26T16:17:42Z",
+        "hn_url": "https://news.ycombinator.com/item?id=12166687"
+      },
+      {
+        "title": "Show HN: I made a site where you practice typing by retyping entire novels",
+        "url": "http://typelit.io",
+        "points": 1589,
+        "num_comments": 378,
+        "author": "Octouroboros",
+        "created_at": "2020-10-06T11:37:53Z",
+        "hn_url": "https://news.ycombinator.com/item?id=24696658"
+      },
+      {
+        "title": "Show HN: I got laid off from Meta and created a minor hit on Steam",
+        "url": "https://news.ycombinator.com/item?id=43186406",
+        "points": 1581,
+        "num_comments": 356,
+        "author": "newobj",
+        "created_at": "2025-02-26T18:19:05Z",
+        "hn_url": "https://news.ycombinator.com/item?id=43186406"
+      },
+      {
+        "title": "Show HN: Jmail – Google Suite for Epstein files",
+        "url": "https://www.jmail.world",
+        "points": 1557,
+        "num_comments": 363,
+        "author": "lukeigel",
+        "created_at": "2025-12-20T21:00:05Z",
+        "hn_url": "https://news.ycombinator.com/item?id=46339600"
+      },
+      {
+        "title": "Show HN: I'm an airline pilot – I built interactive graphs/globes of my flights",
+        "url": "https://jameshard.ing/pilot",
+        "points": 1539,
+        "num_comments": 197,
+        "author": "jamesharding",
+        "created_at": "2025-06-27T13:06:54Z",
+        "hn_url": "https://news.ycombinator.com/item?id=44396518"
+      },
+      {
+        "title": "Show HN: Airmash – Multiplayer Missile Warfare HTML5 Game",
+        "url": "https://airma.sh/",
+        "points": 1535,
+        "num_comments": 304,
+        "author": "fivesigma",
+        "created_at": "2017-12-10T16:23:16Z",
+        "hn_url": "https://news.ycombinator.com/item?id=15892066"
+      },
+      {
+        "title": "Show HN: Beeper Mini – iMessage client for Android",
+        "url": "https://www.beeper.com/",
+        "points": 1521,
+        "num_comments": 874,
+        "author": "erohead",
+        "created_at": "2023-12-05T15:06:21Z",
+        "hn_url": "https://news.ycombinator.com/item?id=38531759"
+      }
+    ],
+    "ask_hn": [
+      {
+        "title": "Ask HN: I’m an FCC Commissioner proposing regulation of IoT security updates",
+        "url": "https://news.ycombinator.com/item?id=37392676",
+        "points": 3387,
+        "num_comments": 925,
+        "author": "SimingtonFCC",
+        "created_at": "2023-09-05T15:07:21Z",
+        "hn_url": "https://news.ycombinator.com/item?id=37392676"
+      },
+      {
+        "title": "Ask HN: I'm a software engineer going blind, how should I prepare?",
+        "url": "https://news.ycombinator.com/item?id=22918980",
+        "points": 3270,
+        "num_comments": 473,
+        "author": "zachrip",
+        "created_at": "2020-04-19T21:33:46Z",
+        "hn_url": "https://news.ycombinator.com/item?id=22918980"
+      },
+      {
+        "title": "Ask HN: Am I the longest-serving programmer – 57 years and counting?",
+        "url": "https://news.ycombinator.com/item?id=23366546",
+        "points": 2634,
+        "num_comments": 531,
+        "author": "genedangelo",
+        "created_at": "2020-05-31T01:53:44Z",
+        "hn_url": "https://news.ycombinator.com/item?id=23366546"
+      },
+      {
+        "title": "Ask HN: Is S3 down?",
+        "url": "https://news.ycombinator.com/item?id=13755673",
+        "points": 2589,
+        "num_comments": 1055,
+        "author": "iamdeedubs",
+        "created_at": "2017-02-28T17:45:58Z",
+        "hn_url": "https://news.ycombinator.com/item?id=13755673"
+      },
+      {
+        "title": "Tell HN: Help restore the tax deduction for software dev in the US (Section 174)",
+        "url": "https://news.ycombinator.com/item?id=44226145",
+        "points": 2439,
+        "num_comments": 907,
+        "author": "dang",
+        "created_at": "2025-06-09T16:28:51Z",
+        "hn_url": "https://news.ycombinator.com/item?id=44226145"
+      },
+      {
+        "title": "Thank HN: You helped me get a new job",
+        "url": "https://news.ycombinator.com/item?id=22050802",
+        "points": 2425,
+        "num_comments": 193,
+        "author": "atum47",
+        "created_at": "2020-01-15T00:51:29Z",
+        "hn_url": "https://news.ycombinator.com/item?id=22050802"
+      },
+      {
+        "title": "Tell HN: New features and a moderator",
+        "url": "https://news.ycombinator.com/item?id=12073675",
+        "points": 2381,
+        "num_comments": 451,
+        "author": "dang",
+        "created_at": "2016-07-11T19:34:57Z",
+        "hn_url": "https://news.ycombinator.com/item?id=12073675"
+      },
+      {
+        "title": "Tell HN: Thank You Dang",
+        "url": "https://news.ycombinator.com/item?id=25225775",
+        "points": 2363,
+        "num_comments": 249,
+        "author": "sinak",
+        "created_at": "2020-11-27T05:35:27Z",
+        "hn_url": "https://news.ycombinator.com/item?id=25225775"
+      },
+      {
+        "title": "Google outage – resolved",
+        "url": "https://news.ycombinator.com/item?id=25415989",
+        "points": 2316,
+        "num_comments": 827,
+        "author": "abluecloud",
+        "created_at": "2020-12-14T11:51:30Z",
+        "hn_url": "https://news.ycombinator.com/item?id=25415989"
+      },
+      {
+        "title": "Thank HN: My bootstrapped startup got acquired today",
+        "url": "https://news.ycombinator.com/item?id=42806247",
+        "points": 2246,
+        "num_comments": 396,
+        "author": "paraschopra",
+        "created_at": "2025-01-23T17:58:05Z",
+        "hn_url": "https://news.ycombinator.com/item?id=42806247"
+      }
+    ]
+  },
+  "github_trending": {
+    "source": "github_trending",
+    "collected_at": "2026-12-03T09:30:33.723981+08:00",
+    "repositories": [
+      {
+        "repo_name": "elementalsouls/Claude-BugHunter",
+        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "language": "Python",
+        "stars_today": 1595,
+        "total_stars": 33209,
+        "forks": 3307,
+        "repo_url": "https://github.com/elementalsouls/Claude-BugHunter"
+      },
+      {
+        "repo_name": "obra/superpowers",
+        "description": "An agentic skills framework & software development methodology that works.",
+        "language": "Shell",
+        "stars_today": 973,
+        "total_stars": 331461,
+        "forks": 29659,
+        "repo_url": "https://github.com/obra/superpowers"
+      },
+      {
+        "repo_name": "firecrawl/firecrawl",
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "language": "TypeScript",
+        "stars_today": 839,
+        "total_stars": 215459,
+        "forks": 11485,
+        "repo_url": "https://github.com/firecrawl/firecrawl"
+      },
+      {
+        "repo_name": "cathrynlavery/diagram-design",
+        "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+        "language": "HTML",
+        "stars_today": 809,
+        "total_stars": 77914,
+        "forks": 5427,
+        "repo_url": "https://github.com/cathrynlavery/diagram-design"
+      },
+      {
+        "repo_name": "zhouxiaoka/autoclip",
+        "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+        "language": "Python",
+        "stars_today": 790,
+        "total_stars": 21004,
+        "forks": 2937,
+        "repo_url": "https://github.com/zhouxiaoka/autoclip"
+      },
+      {
+        "repo_name": "XiaoYouChR/Ghost-Downloader-3",
+        "description": "The only downloader you need. 下载器的集大成者。",
+        "language": "Python",
+        "stars_today": 771,
+        "total_stars": 23558,
+        "forks": 1656,
+        "repo_url": "https://github.com/XiaoYouChR/Ghost-Downloader-3"
+      },
+      {
+        "repo_name": "mvanhorn/last30days-skill",
+        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+        "language": "Python",
+        "stars_today": 693,
+        "total_stars": 79610,
+        "forks": 7275,
+        "repo_url": "https://github.com/mvanhorn/last30days-skill"
+      },
+      {
+        "repo_name": "HKUDS/CLI-Anything",
+        "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub:https://clianything.cc/",
+        "language": "Python",
+        "stars_today": 577,
+        "total_stars": 69992,
+        "forks": 6563,
+        "repo_url": "https://github.com/HKUDS/CLI-Anything"
+      },
+      {
+        "repo_name": "jingyaogong/minimind",
+        "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+        "language": "Python",
+        "stars_today": 557,
+        "total_stars": 74834,
+        "forks": 9911,
+        "repo_url": "https://github.com/jingyaogong/minimind"
+      },
+      {
+        "repo_name": "p-e-w/heretic",
+        "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
+        "language": "Python",
+        "stars_today": 497,
+        "total_stars": 45097,
+        "forks": 8106,
+        "repo_url": "https://github.com/p-e-w/heretic"
+      },
+      {
+        "repo_name": "toeverything/AFFiNE",
+        "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+        "language": "TypeScript",
+        "stars_today": 463,
+        "total_stars": 81768,
+        "forks": 6133,
+        "repo_url": "https://github.com/toeverything/AFFiNE"
+      },
+      {
+        "repo_name": "google-labs-code/stitch-skills",
+        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+        "language": "TypeScript",
+        "stars_today": 400,
+        "total_stars": 15730,
+        "forks": 1856,
+        "repo_url": "https://github.com/google-labs-code/stitch-skills"
+      },
+      {
+        "repo_name": "mjmirza/app-store-compliance",
+        "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+        "language": "Shell",
+        "stars_today": 396,
+        "total_stars": 10614,
+        "forks": 879,
+        "repo_url": "https://github.com/mjmirza/app-store-compliance"
+      },
+      {
+        "repo_name": "Tracer-Cloud/opensre",
+        "description": "The open-source agent for CI/CD reliability.",
+        "language": "Python",
+        "stars_today": 302,
+        "total_stars": 17621,
+        "forks": 2397,
+        "repo_url": "https://github.com/Tracer-Cloud/opensre"
+      },
+      {
+        "repo_name": "rustdesk/rustdesk",
+        "description": "An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.",
+        "language": "Rust",
+        "stars_today": 297,
+        "total_stars": 132811,
+        "forks": 21610,
+        "repo_url": "https://github.com/rustdesk/rustdesk"
+      },
+      {
+        "repo_name": "anomalyco/opencode",
+        "description": "The open source coding agent.",
+        "language": "TypeScript",
+        "stars_today": 253,
+        "total_stars": 230695,
+        "forks": 31504,
+        "repo_url": "https://github.com/anomalyco/opencode"
+      },
+      {
+        "repo_name": "cursor/plugins",
+        "description": "Cursor plugin specification and official plugins",
+        "language": "TypeScript",
+        "stars_today": 232,
+        "total_stars": 21109,
+        "forks": 2509,
+        "repo_url": "https://github.com/cursor/plugins"
+      },
+      {
+        "repo_name": "earendil-works/pi",
+        "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+        "language": "TypeScript",
+        "stars_today": 216,
+        "total_stars": 125310,
+        "forks": 16228,
+        "repo_url": "https://github.com/earendil-works/pi"
+      },
+      {
+        "repo_name": "github/spec-kit",
+        "description": "💫 Toolkit to help you get started with SDD or any other process!",
+        "language": "Python",
+        "stars_today": 206,
+        "total_stars": 153518,
+        "forks": 13796,
+        "repo_url": "https://github.com/github/spec-kit"
+      },
+      {
+        "repo_name": "microsoft/markitdown",
+        "description": "Python tool for converting files and office documents to Markdown.",
+        "language": "Python",
+        "stars_today": 191,
+        "total_stars": 199515,
+        "forks": 15183,
+        "repo_url": "https://github.com/microsoft/markitdown"
+      },
+      {
+        "repo_name": "hieunc229/mailflare",
+        "description": "Email for professionals and teams",
+        "language": "TypeScript",
+        "stars_today": 171,
+        "total_stars": 8458,
+        "forks": 1520,
+        "repo_url": "https://github.com/hieunc229/mailflare"
+      },
+      {
+        "repo_name": "openvinotoolkit/openvino",
+        "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+        "language": "C++",
+        "stars_today": 157,
+        "total_stars": 13615,
+        "forks": 4038,
+        "repo_url": "https://github.com/openvinotoolkit/openvino"
+      },
+      {
+        "repo_name": "Imbad0202/academic-research-skills",
+        "description": "Academic Research Skills for Claude Code: research → write → review → revise → finalize",
+        "language": "Python",
+        "stars_today": 153,
+        "total_stars": 59426,
+        "forks": 4516,
+        "repo_url": "https://github.com/Imbad0202/academic-research-skills"
+      },
+      {
+        "repo_name": "rtk-ai/rtk",
+        "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
+        "language": "Rust",
+        "stars_today": 136,
+        "total_stars": 88594,
+        "forks": 5715,
+        "repo_url": "https://github.com/rtk-ai/rtk"
+      },
+      {
+        "repo_name": "nginx/nginx",
+        "description": "The official NGINX Open Source repository.",
+        "language": "C",
+        "stars_today": 132,
+        "total_stars": 34254,
+        "forks": 8691,
+        "repo_url": "https://github.com/nginx/nginx"
+      },
+      {
+        "repo_name": "t8y2/dbx",
+        "description": "lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。",
+        "language": "Rust",
+        "stars_today": 130,
+        "total_stars": 32218,
+        "forks": 2954,
+        "repo_url": "https://github.com/t8y2/dbx"
+      },
+      {
+        "repo_name": "Fission-AI/OpenSpec",
+        "description": "Spec-driven development (SDD) for AI coding assistants.",
+        "language": "TypeScript",
+        "stars_today": 113,
+        "total_stars": 76292,
+        "forks": 5240,
+        "repo_url": "https://github.com/Fission-AI/OpenSpec"
+      },
+      {
+        "repo_name": "lbjlaq/Antigravity-Manager",
+        "description": "Professional Antigravity Account Manager & Switcher. One-click seamless account switching for Antigravity Tools. Built with Tauri v2 + React (Rust).专业的 Antigravity 账号管理与切换工具。为 Antigravity 提供一键无缝账号切换功能。",
+        "language": "Rust",
+        "stars_today": 97,
+        "total_stars": 34779,
+        "forks": 3643,
+        "repo_url": "https://github.com/lbjlaq/Antigravity-Manager"
+      },
+      {
+        "repo_name": "colbymchenry/codegraph",
+        "description": "Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local",
+        "language": "TypeScript",
+        "stars_today": 94,
+        "total_stars": 79438,
+        "forks": 5311,
+        "repo_url": "https://github.com/colbymchenry/codegraph"
+      },
+      {
+        "repo_name": "google-research/paper-orchestra",
+        "description": "PaperOrchestra is a multi-agent framework for automated AI research paper writing.",
+        "language": "Python",
+        "stars_today": 83,
+        "total_stars": 7161,
+        "forks": 882,
+        "repo_url": "https://github.com/google-research/paper-orchestra"
+      },
+      {
+        "repo_name": "FlashML-org/FreeVideo",
+        "description": "Make videos on the computer you already own. FreeVideo runs MiniMax H3 in as little as 8 GB of VRAM and 16 GB of RAM, and adapts its acceleration path to your hardware.",
+        "language": "Python",
+        "stars_today": 78,
+        "total_stars": 5719,
+        "forks": 802,
+        "repo_url": "https://github.com/FlashML-org/FreeVideo"
+      },
+      {
+        "repo_name": "agentscope-ai/agentscope",
+        "description": "Build and run agents you can see, understand and trust.",
+        "language": "Python",
+        "stars_today": 65,
+        "total_stars": 37074,
+        "forks": 3973,
+        "repo_url": "https://github.com/agentscope-ai/agentscope"
+      },
+      {
+        "repo_name": "phone-harness/phone-harness",
+        "description": "let your agent control your phone",
+        "language": "Python",
+        "stars_today": 63,
+        "total_stars": 6645,
+        "forks": 695,
+        "repo_url": "https://github.com/phone-harness/phone-harness"
+      },
+      {
+        "repo_name": "superdesigndev/treg",
+        "description": "OpenRouter for agent tools. Join community here:https://discord.gg/6mQYYfFMAn",
+        "language": "Python",
+        "stars_today": 58,
+        "total_stars": 10130,
+        "forks": 1064,
+        "repo_url": "https://github.com/superdesigndev/treg"
+      },
+      {
+        "repo_name": "twentyhq/twenty",
+        "description": "The open alternative to Salesforce, designed for AI.",
+        "language": "TypeScript",
+        "stars_today": 57,
+        "total_stars": 61821,
+        "forks": 10277,
+        "repo_url": "https://github.com/twentyhq/twenty"
+      },
+      {
+        "repo_name": "NYLLON-SOFTWARE/SignuDoc",
+        "description": "Open-source document signature platform. Not affiliated with DocuSign.",
+        "language": "TypeScript",
+        "stars_today": 53,
+        "total_stars": 3971,
+        "forks": 873,
+        "repo_url": "https://github.com/NYLLON-SOFTWARE/SignuDoc"
+      },
+      {
+        "repo_name": "appwrite/appwrite",
+        "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+        "language": "TypeScript",
+        "stars_today": 49,
+        "total_stars": 58781,
+        "forks": 5922,
+        "repo_url": "https://github.com/appwrite/appwrite"
+      },
+      {
+        "repo_name": "bendlang/bend",
+        "description": "Bend 2: a fast language that blocks AI mistakes via proof. Install: curl -fsSLhttps://bend-lang.com/install.sh| sh",
+        "language": "TypeScript",
+        "stars_today": 40,
+        "total_stars": 26142,
+        "forks": 845,
+        "repo_url": "https://github.com/bendlang/bend"
+      },
+      {
+        "repo_name": "oxc-project/tsrs",
+        "description": "Rust port of the TypeScript 7 type checker",
+        "language": "Rust",
+        "stars_today": 38,
+        "total_stars": 3549,
+        "forks": 87,
+        "repo_url": "https://github.com/oxc-project/tsrs"
+      },
+      {
+        "repo_name": "wshobson/agents",
+        "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
+        "language": "Python",
+        "stars_today": 34,
+        "total_stars": 43165,
+        "forks": 4579,
+        "repo_url": "https://github.com/wshobson/agents"
+      },
+      {
+        "repo_name": "pola-rs/polars",
+        "description": "Extremely fast Query Engine for DataFrames, written in Rust",
+        "language": "Rust",
+        "stars_today": 31,
+        "total_stars": 40670,
+        "forks": 3287,
+        "repo_url": "https://github.com/pola-rs/polars"
+      },
+      {
+        "repo_name": "apache/airflow",
+        "description": "Apache Airflow - A platform to programmatically author, schedule, and monitor workflows",
+        "language": "Python",
+        "stars_today": 29,
+        "total_stars": 47816,
+        "forks": 18475,
+        "repo_url": "https://github.com/apache/airflow"
+      },
+      {
+        "repo_name": "odoo/odoo",
+        "description": "Odoo. Open Source Apps To Grow Your Business.",
+        "language": "Python",
+        "stars_today": 29,
+        "total_stars": 56278,
+        "forks": 34482,
+        "repo_url": "https://github.com/odoo/odoo"
+      },
+      {
+        "repo_name": "janhq/jan",
+        "description": "Jan is an open source alternative to ChatGPT that runs 100% offline on your computer.",
+        "language": "Rust",
+        "stars_today": 29,
+        "total_stars": 46352,
+        "forks": 3311,
+        "repo_url": "https://github.com/janhq/jan"
+      },
+      {
+        "repo_name": "perspective-dev/perspective",
+        "description": "A data visualization and analytics component, especially well-suited for large and/or streaming datasets.",
+        "language": "Rust",
+        "stars_today": 29,
+        "total_stars": 11970,
+        "forks": 1391,
+        "repo_url": "https://github.com/perspective-dev/perspective"
+      },
+      {
+        "repo_name": "awslabs/cli-agent-orchestrator",
+        "description": "Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated tmux sessions",
+        "language": "Python",
+        "stars_today": 28,
+        "total_stars": 1835,
+        "forks": 368,
+        "repo_url": "https://github.com/awslabs/cli-agent-orchestrator"
+      },
+      {
+        "repo_name": "solidjs/solid",
+        "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+        "language": "TypeScript",
+        "stars_today": 28,
+        "total_stars": 37074,
+        "forks": 1232,
+        "repo_url": "https://github.com/solidjs/solid"
+      },
+      {
+        "repo_name": "mastra-ai/mastra",
+        "description": "Mastra is the modern TypeScript framework for AI-powered applications and agents.",
+        "language": "TypeScript",
+        "stars_today": 27,
+        "total_stars": 29975,
+        "forks": 3171,
+        "repo_url": "https://github.com/mastra-ai/mastra"
+      },
+      {
+        "repo_name": "SWE-agent/mini-swe-agent",
+        "description": "The 100 line AI agent that solves GitHub issues or helps you in your command line. Radically simple, no huge configs, no giant monorepo—but scores >74% on SWE-bench verified!",
+        "language": "Python",
+        "stars_today": 26,
+        "total_stars": 10261,
+        "forks": 1392,
+        "repo_url": "https://github.com/SWE-agent/mini-swe-agent"
+      },
+      {
+        "repo_name": "croffasia/itsaplan",
+        "description": "⭐️⭐️⭐️ Open-source, self-hosted alternative to Linear and Plane. Project management and issue tracking where teams and AI agents work side by side to plan and ship products.",
+        "language": "TypeScript",
+        "stars_today": 25,
+        "total_stars": 2843,
+        "forks": 378,
+        "repo_url": "https://github.com/croffasia/itsaplan"
+      },
+      {
+        "repo_name": "louis-e/arnis",
+        "description": "Generate any location from the real world in Minecraft with a high level of detail.",
+        "language": "Rust",
+        "stars_today": 24,
+        "total_stars": 18978,
+        "forks": 1603,
+        "repo_url": "https://github.com/louis-e/arnis"
+      },
+      {
+        "repo_name": "tianma-if/edgeever",
+        "description": "AI-native note-taking app & Evernote/Obsidian alternative. Instant all-platform sync, rich notes (tables, mind maps, diagrams, posters), web clipper & MCP. 100% free on Cloudflare or Docker.",
+        "language": "TypeScript",
+        "stars_today": 23,
+        "total_stars": 3883,
+        "forks": 2005,
+        "repo_url": "https://github.com/tianma-if/edgeever"
+      },
+      {
+        "repo_name": "SaladDay/cc-switch-cli",
+        "description": "⭐️ A cross-platform CLI All-in-One assistant tool for Claude Code, Codex & Gemini CLI.",
+        "language": "Rust",
+        "stars_today": 22,
+        "total_stars": 5658,
+        "forks": 536,
+        "repo_url": "https://github.com/SaladDay/cc-switch-cli"
+      },
+      {
+        "repo_name": "malisper/pgrust",
+        "description": "Postgres rewritten in Rust, now faster than Postgres and Clickhouse",
+        "language": "Rust",
+        "stars_today": 19,
+        "total_stars": 6373,
+        "forks": 262,
+        "repo_url": "https://github.com/malisper/pgrust"
+      },
+      {
+        "repo_name": "samuelgursky/davinci-resolve-mcp",
+        "description": "MCP server integration for DaVinci Resolve Studio",
+        "language": "Python",
+        "stars_today": 17,
+        "total_stars": 4557,
+        "forks": 517,
+        "repo_url": "https://github.com/samuelgursky/davinci-resolve-mcp"
+      },
+      {
+        "repo_name": "0xPlaygrounds/rig",
+        "description": "⚙️🦀 Build modular and scalable LLM Applications in Rust",
+        "language": "Rust",
+        "stars_today": 17,
+        "total_stars": 9362,
+        "forks": 1042,
+        "repo_url": "https://github.com/0xPlaygrounds/rig"
+      },
+      {
+        "repo_name": "pytorch/torchtitan",
+        "description": "A PyTorch native platform for training generative AI models",
+        "language": "Python",
+        "stars_today": 15,
+        "total_stars": 6042,
+        "forks": 1122,
+        "repo_url": "https://github.com/pytorch/torchtitan"
+      },
+      {
+        "repo_name": "wealthfolio/wealthfolio",
+        "description": "A beautiful, private, local-first personal finance tracker. Investments, net worth, spending, and simulations.",
+        "language": "Rust",
+        "stars_today": 12,
+        "total_stars": 9872,
+        "forks": 865,
+        "repo_url": "https://github.com/wealthfolio/wealthfolio"
+      },
+      {
+        "repo_name": "vllm-project/vllm-ascend",
+        "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+        "language": "Python",
+        "stars_today": 11,
+        "total_stars": 3193,
+        "forks": 2917,
+        "repo_url": "https://github.com/vllm-project/vllm-ascend"
+      },
+      {
+        "repo_name": "juspay/hyperswitch",
+        "description": "Open source, composable payments platform | PCI compliant | SaaS and Self-host options | Enables connectivity to multiple payment, payout, fraud, vault and tokenization providers | Uplifts authorization with intelligent routing and revenue recovery | Reduce payment processing costs with cost observability | Reduces payment ops with reconciliation",
+        "language": "Rust",
+        "stars_today": 10,
+        "total_stars": 45964,
+        "forks": 6705,
+        "repo_url": "https://github.com/juspay/hyperswitch"
+      },
+      {
+        "repo_name": "visgl/deck.gl",
+        "description": "WebGL2 powered visualization framework",
+        "language": "TypeScript",
+        "stars_today": 7,
+        "total_stars": 14857,
+        "forks": 2315,
+        "repo_url": "https://github.com/visgl/deck.gl"
+      },
+      {
+        "repo_name": "ruffle-rs/ruffle",
+        "description": "A Flash Player emulator written in Rust",
+        "language": "Rust",
+        "stars_today": 7,
+        "total_stars": 19028,
+        "forks": 1218,
+        "repo_url": "https://github.com/ruffle-rs/ruffle"
+      }
+    ]
+  },
+  "producthunt": {
+    "source": "producthunt",
+    "collected_at": "2026-12-03T09:30:46.463605+08:00",
+    "skipped": true,
+    "reason": "PH_TOKEN not set",
+    "products": []
+  },
+  "huggingface": {
+    "source": "huggingface",
+    "collected_at": "2026-12-03T09:30:46.463628+08:00",
+    "models": [
+      {
+        "model_name": "Amazon-FMR/Ergo",
+        "author": "Amazon-FMR",
+        "pipeline_tag": "text-generation",
+        "likes": 1622,
+        "downloads": 3035,
+        "trending_score": 1403,
+        "last_modified": null,
+        "model_url": "https://huggingface.co/Amazon-FMR/Ergo"
+      },
+      {
+        "model_name": "baidu/Unlimited-SVG",
+        "author": "baidu",
+        "pipeline_tag": "image-text-to-text",
+        "likes": 1342,
+        "downloads": 5610,
+        "trending_score": 1124,
+        "last_modified": null,
+        "model_url": "https://huggingface.co/baidu/Unlimited-SVG"
+      },
+      {
+        "model_name": "thinkingmachines/Inkling-2-Mini",
+        "author": "thinkingmachines",
+        "pipeline_tag": "image-text-to-text",
+        "likes": 3895,
+        "downloads": 286752,
+        "trending_score": 899,
+        "last_modified": null,
+        "model_url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+      },
+      {
+        "model_name": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+        "author": "prism-ml",
+        "pipeline_tag": "text-generation",
+        "likes": 1080,
+        "downloads": 881090,
+        "trending_score": 659,
+        "last_modified": null,
+        "model_url": "https://huggingface.co/prism-ml/Ternary-Bonsai-2.5-27B-GGUF"
+      },
+      {
+        "model_name": "kandinskylab/Kandinsky-ImageSR-2.0",
+        "author": "kandinskylab",
+        "pipeline_tag": "image-to-image",
+        "likes": 561,
+        "downloads": 5452,
+        "trending_score": 489,
+        "last_modified": null,
+        "model_url": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0"
+      },
+      {
+        "model_name": "SulphurAI/Sulphur-3",
+        "author": "SulphurAI",
+        "pipeline_tag": null,
+        "likes": 1341,
+        "downloads": 1105896,
+        "trending_score": 394,
+        "last_modified": null,
+        "model_url": "https://huggingface.co/SulphurAI/Sulphur-3"
+      },
+      {
+        "model_name": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+        "author": "ISTA-DASLab",
+        "pipeline_tag": "text-generation",
+        "likes": 459,
+        "downloads": 230289,
+        "trending_score": 394,
+        "last_modified": null,
+        "model_url": "https://huggingface.co/ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF"
+      },
+      {
+        "model_name": "Lightricks/LTX-2.5",
+        "author": "Lightricks",
+        "pipeline_tag": "image-to-video",
+        "likes": 13781,
+        "downloads": 3059203,
+        "trending_score": 360,
+        "last_modified": null,
+        "model_url": "https://huggingface.co/Lightricks/LTX-2.5"
+      },
+      {
+        "model_name": "unsloth/Inkling-2-Mini-GGUF",
+        "author": "unsloth",
+        "pipeline_tag": "image-text-to-text",
+        "likes": 1705,
+        "downloads": 4862336,
+        "trending_score": 349,
+        "last_modified": null,
+        "model_url": "https://huggingface.co/unsloth/Inkling-2-Mini-GGUF"
+      },
+      {
+        "model_name": "ibm-granite/granite-docling-v2-2b",
+        "author": "ibm-granite",
+        "pipeline_tag": "image-text-to-text",
+        "likes": 330,
+        "downloads": 3088,
+        "trending_score": 276,
+        "last_modified": null,
+        "model_url": "https://huggingface.co/ibm-granite/granite-docling-v2-2b"
+      },
+      {
+        "model_name": "google/cellgemma-e4b",
+        "author": "google",
+        "pipeline_tag": "text-generation",
+        "likes": 321,
+        "downloads": 1544,
+        "trending_score": 266,
+        "last_modified": null,
+        "model_url": "https://huggingface.co/google/cellgemma-e4b"
+      },
+      {
+        "model_name": "inclusionAI/Ming-Image-0.2-Design",
+        "author": "inclusionAI",
+        "pipeline_tag": "text-to-image",
+        "likes": 307,
+        "downloads": 1979,
+        "trending_score": 261,
+        "last_modified": null,
+        "model_url": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design"
+      },
+      {
+        "model_name": "nvidia/Nemotron-Labs-Image-30B-A3B",
+        "author": "nvidia",
+        "pipeline_tag": "text-to-image",
+        "likes": 459,
+        "downloads": 3488,
+        "trending_score": 259,
+        "last_modified": null,
+        "model_url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
+      },
+      {
+        "model_name": "mistralai/Mistral-Multimodal-Embed-1B",
+        "author": "mistralai",
+        "pipeline_tag": "feature-extraction",
+        "likes": 286,
+        "downloads": 3636,
+        "trending_score": 246,
+        "last_modified": null,
+        "model_url": "https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"
+      },
+      {
+        "model_name": "Qwen/Qwen3.8-27B",
+        "author": "Qwen",
+        "pipeline_tag": "image-text-to-text",
+        "likes": 20808,
+        "downloads": 4794947,
+        "trending_score": 234,
+        "last_modified": null,
+        "model_url": "https://huggingface.co/Qwen/Qwen3.8-27B"
+      },
+      {
+        "model_name": "poseljacob/Inkling-2-Mini-tweet-v5",
+        "author": "poseljacob",
+        "pipeline_tag": null,
+        "likes": 276,
+        "downloads": 0,
+        "trending_score": 228,
+        "last_modified": null,
+        "model_url": "https://huggingface.co/poseljacob/Inkling-2-Mini-tweet-v5"
+      },
+      {
+        "model_name": "sand-ai/MAGI-2-preview",
+        "author": "sand-ai",
+        "pipeline_tag": "image-text-to-video",
+        "likes": 427,
+        "downloads": 0,
+        "trending_score": 203,
+        "last_modified": null,
+        "model_url": "https://huggingface.co/sand-ai/MAGI-2-preview"
+      },
+      {
+        "model_name": "facebook/sam-3d-body-dinov3",
+        "author": "facebook",
+        "pipeline_tag": null,
+        "likes": 2199,
+        "downloads": 24957,
+        "trending_score": 196,
+        "last_modified": null,
+        "model_url": "https://huggingface.co/facebook/sam-3d-body-dinov3"
+      },
+      {
+        "model_name": "llamaindex/OCRia-nano-1",
+        "author": "llamaindex",
+        "pipeline_tag": "image-to-text",
+        "likes": 432,
+        "downloads": 20043,
+        "trending_score": 172,
+        "last_modified": null,
+        "model_url": "https://huggingface.co/llamaindex/OCRia-nano-1"
+      },
+      {
+        "model_name": "strata-engine/Inkling-2-Mini-Strata",
+        "author": "strata-engine",
+        "pipeline_tag": "image-text-to-text",
+        "likes": 334,
+        "downloads": 6709,
+        "trending_score": 160,
+        "last_modified": null,
+        "model_url": "https://huggingface.co/strata-engine/Inkling-2-Mini-Strata"
+      }
+    ]
+  },
+  "reddit": {
+    "source": "reddit",
+    "collected_at": "2026-12-03T09:30:46.559055+08:00",
+    "posts": [],
+    "failed_subreddits": [
+      "SaaS",
+      "SideProject",
+      "indiehackers",
+      "selfhosted",
+      "programming"
+    ]
+  },
+  "google_trends": {
+    "source": "google_trends",
+    "collected_at": "2026-12-03T09:30:58.981887+08:00",
+    "skipped": true,
+    "reason": "SERPAPI_KEY not set",
+    "trends": []
+  }
+}
