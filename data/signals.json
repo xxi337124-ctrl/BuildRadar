@@ -1,28 +1,4 @@
 {
-  "2026-09-06": [
-    {
-      "signal_id": "ai-agent-1d72e998",
-      "primary_keyword": "ai agent",
-      "keywords": [
-        "ai agent"
-      ],
-      "platform_count": 2,
-      "grade": "B",
-      "type": "rising_tool",
-      "top_score": 2845
-    },
-    {
-      "signal_id": "claude-8bb75b30",
-      "primary_keyword": "claude",
-      "keywords": [
-        "claude"
-      ],
-      "platform_count": 2,
-      "grade": "B",
-      "type": "rising_tool",
-      "top_score": 1314
-    }
-  ],
   "2026-09-07": [
     {
       "signal_id": "skills-a658279f",
@@ -2861,6 +2837,41 @@
       "grade": "B",
       "type": "opportunity",
       "top_score": 634
+    }
+  ],
+  "2026-12-06": [
+    {
+      "signal_id": "ai-agent-1d72e998",
+      "primary_keyword": "ai agent",
+      "keywords": [
+        "ai agent"
+      ],
+      "platform_count": 2,
+      "grade": "B",
+      "type": "rising_tool",
+      "top_score": 2810
+    },
+    {
+      "signal_id": "claude-8bb75b30",
+      "primary_keyword": "claude",
+      "keywords": [
+        "claude"
+      ],
+      "platform_count": 2,
+      "grade": "B",
+      "type": "opportunity",
+      "top_score": 1120
+    },
+    {
+      "signal_id": "openai-2c6ee24b",
+      "primary_keyword": "openai",
+      "keywords": [
+        "openai"
+      ],
+      "platform_count": 2,
+      "grade": "B",
+      "type": "rising_tool",
+      "top_score": 1120
     }
   ]
 }
