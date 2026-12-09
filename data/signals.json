@@ -1,39 +1,4 @@
 {
-  "2026-09-09": [
-    {
-      "signal_id": "claude-8bb75b30",
-      "primary_keyword": "claude",
-      "keywords": [
-        "claude"
-      ],
-      "platform_count": 2,
-      "grade": "B",
-      "type": "rising_tool",
-      "top_score": 1427
-    },
-    {
-      "signal_id": "ai-agent-1d72e998",
-      "primary_keyword": "ai agent",
-      "keywords": [
-        "ai agent"
-      ],
-      "platform_count": 2,
-      "grade": "B",
-      "type": "rising_tool",
-      "top_score": 1427
-    },
-    {
-      "signal_id": "i-have-adhd-57445484",
-      "primary_keyword": "i-have-adhd",
-      "keywords": [
-        "i-have-adhd"
-      ],
-      "platform_count": 2,
-      "grade": "B",
-      "type": "rising_tool",
-      "top_score": 656
-    }
-  ],
   "2026-09-10": [
     {
       "signal_id": "openai-2c6ee24b",
@@ -2883,6 +2848,30 @@
       "grade": "B",
       "type": "rising_tool",
       "top_score": 414
+    }
+  ],
+  "2026-12-09": [
+    {
+      "signal_id": "gemini-48bafc50",
+      "primary_keyword": "gemini",
+      "keywords": [
+        "gemini"
+      ],
+      "platform_count": 2,
+      "grade": "B",
+      "type": "opportunity",
+      "top_score": 3346
+    },
+    {
+      "signal_id": "claude-8bb75b30",
+      "primary_keyword": "claude",
+      "keywords": [
+        "claude"
+      ],
+      "platform_count": 2,
+      "grade": "B",
+      "type": "rising_tool",
+      "top_score": 3082
     }
   ]
 }
