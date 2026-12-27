@@ -1,28 +1,4 @@
 {
-  "2026-09-27": [
-    {
-      "signal_id": "ai-agent-1d72e998",
-      "primary_keyword": "ai agent",
-      "keywords": [
-        "ai agent"
-      ],
-      "platform_count": 2,
-      "grade": "B",
-      "type": "rising_tool",
-      "top_score": 2608
-    },
-    {
-      "signal_id": "ai-4921c0e2",
-      "primary_keyword": "ai",
-      "keywords": [
-        "ai"
-      ],
-      "platform_count": 2,
-      "grade": "B",
-      "type": "rising_tool",
-      "top_score": 197
-    }
-  ],
   "2026-09-28": [
     {
       "signal_id": "rust-72812e30",
@@ -2904,6 +2880,30 @@
       "grade": "B",
       "type": "rising_tool",
       "top_score": 2825
+    }
+  ],
+  "2026-12-27": [
+    {
+      "signal_id": "gemini-48bafc50",
+      "primary_keyword": "gemini",
+      "keywords": [
+        "gemini"
+      ],
+      "platform_count": 2,
+      "grade": "B",
+      "type": "opportunity",
+      "top_score": 3346
+    },
+    {
+      "signal_id": "ai-4921c0e2",
+      "primary_keyword": "ai",
+      "keywords": [
+        "ai"
+      ],
+      "platform_count": 2,
+      "grade": "B",
+      "type": "rising_tool",
+      "top_score": 1026
     }
   ]
 }
