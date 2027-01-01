@@ -1,61 +1,4 @@
 {
-  "2026-10-02": [
-    {
-      "signal_id": "gemini-48bafc50",
-      "primary_keyword": "gemini",
-      "keywords": [
-        "gemini"
-      ],
-      "platform_count": 2,
-      "grade": "B",
-      "type": "opportunity",
-      "top_score": 3346
-    },
-    {
-      "signal_id": "pi-72ab8af5",
-      "primary_keyword": "pi",
-      "keywords": [
-        "pi"
-      ],
-      "platform_count": 2,
-      "grade": "B",
-      "type": "rising_tool",
-      "top_score": 1249
-    },
-    {
-      "signal_id": "claude-8bb75b30",
-      "primary_keyword": "claude",
-      "keywords": [
-        "claude"
-      ],
-      "platform_count": 2,
-      "grade": "B",
-      "type": "rising_tool",
-      "top_score": 642
-    },
-    {
-      "signal_id": "clef-afe13a2b",
-      "primary_keyword": "clef",
-      "keywords": [
-        "clef"
-      ],
-      "platform_count": 2,
-      "grade": "B",
-      "type": "rising_tool",
-      "top_score": 500
-    },
-    {
-      "signal_id": "deepseek-b6db407c",
-      "primary_keyword": "deepseek",
-      "keywords": [
-        "deepseek"
-      ],
-      "platform_count": 2,
-      "grade": "B",
-      "type": "rising_tool",
-      "top_score": 311
-    }
-  ],
   "2026-10-03": [
     {
       "signal_id": "gemini-48bafc50",
@@ -2915,6 +2858,41 @@
       "grade": "B",
       "type": "rising_tool",
       "top_score": 1488
+    }
+  ],
+  "2027-01-01": [
+    {
+      "signal_id": "claude-8bb75b30",
+      "primary_keyword": "claude",
+      "keywords": [
+        "claude"
+      ],
+      "platform_count": 2,
+      "grade": "B",
+      "type": "rising_tool",
+      "top_score": 905
+    },
+    {
+      "signal_id": "river-1-base-2521d1f3",
+      "primary_keyword": "river-1-base",
+      "keywords": [
+        "river-1-base"
+      ],
+      "platform_count": 2,
+      "grade": "B",
+      "type": "rising_tool",
+      "top_score": 868
+    },
+    {
+      "signal_id": "openai-codex-788c25f0",
+      "primary_keyword": "openai codex",
+      "keywords": [
+        "openai codex"
+      ],
+      "platform_count": 2,
+      "grade": "B",
+      "type": "rising_tool",
+      "top_score": 527
     }
   ]
 }
