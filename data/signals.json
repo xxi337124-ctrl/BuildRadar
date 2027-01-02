@@ -1,28 +1,4 @@
 {
-  "2026-10-03": [
-    {
-      "signal_id": "gemini-48bafc50",
-      "primary_keyword": "gemini",
-      "keywords": [
-        "gemini"
-      ],
-      "platform_count": 2,
-      "grade": "B",
-      "type": "opportunity",
-      "top_score": 3346
-    },
-    {
-      "signal_id": "claude-8bb75b30",
-      "primary_keyword": "claude",
-      "keywords": [
-        "claude"
-      ],
-      "platform_count": 2,
-      "grade": "B",
-      "type": "opportunity",
-      "top_score": 683
-    }
-  ],
   "2026-10-04": [
     {
       "signal_id": "gemini-48bafc50",
@@ -2893,6 +2869,30 @@
       "grade": "B",
       "type": "rising_tool",
       "top_score": 527
+    }
+  ],
+  "2027-01-02": [
+    {
+      "signal_id": "river-1-base-2521d1f3",
+      "primary_keyword": "river-1-base",
+      "keywords": [
+        "river-1-base"
+      ],
+      "platform_count": 2,
+      "grade": "B",
+      "type": "rising_tool",
+      "top_score": 1114
+    },
+    {
+      "signal_id": "claude-8bb75b30",
+      "primary_keyword": "claude",
+      "keywords": [
+        "claude"
+      ],
+      "platform_count": 2,
+      "grade": "B",
+      "type": "rising_tool",
+      "top_score": 884
     }
   ]
 }
